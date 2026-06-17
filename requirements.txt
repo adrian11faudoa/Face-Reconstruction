@@ -1,0 +1,40 @@
+# ─── Face Reconstruction Studio — Requirements ──────────────────────────
+# Install with: pip install -r requirements.txt --break-system-packages
+# For GPU support ensure CUDA 11.8+ and matching torch build (see README).
+
+# ─── UI ─────────────────────────────────────────────────────────────────
+PySide6>=6.6.0
+
+# ─── Core image processing ───────────────────────────────────────────────
+numpy>=1.24.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+scipy>=1.11.0
+
+# ─── Deep learning runtime ───────────────────────────────────────────────
+# PyTorch — CPU-only default. For GPU see: https://pytorch.org/get-started/
+torch>=2.1.0
+torchvision>=0.16.0
+onnxruntime>=1.16.0          # CPU ONNX; for GPU: onnxruntime-gpu
+
+# ─── Face analysis & identity ────────────────────────────────────────────
+insightface>=0.7.3
+onnx>=1.14.0
+
+# ─── Image generation (Stable Diffusion) ─────────────────────────────────
+diffusers>=0.24.0
+transformers>=4.35.0
+accelerate>=0.24.0
+safetensors>=0.4.0
+huggingface-hub>=0.19.0
+
+# ─── Face restoration ─────────────────────────────────────────────────────
+gfpgan>=1.3.8
+basicsr>=1.4.2
+facexlib>=0.3.0
+realesrgan>=0.3.0
+
+# ─── Utilities ────────────────────────────────────────────────────────────
+requests>=2.31.0
+tqdm>=4.66.0
+click>=8.1.0

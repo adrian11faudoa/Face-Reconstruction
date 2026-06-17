@@ -1,0 +1,36 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Model weights (large files — download separately)
+models/weights/*.pth
+models/weights/*.onnx
+models/weights/*.safetensors
+!models/weights/.gitkeep
+
+# App data
+logs/
+config/user_settings.json
+
+# HuggingFace cache
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
